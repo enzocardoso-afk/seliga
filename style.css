@@ -1,71 +1,80 @@
 body {
     margin: 0;
-    padding: 0;
     font-family: Arial, sans-serif;
-    background-color: #151515;
+    background-color: #202020;
     color: white;
 }
 
 /* Cabeçalho */
 header {
-    background-color: darkred;
-    color: white;
+    background-color: #303030;
+    padding: 30px;
     text-align: center;
-    padding: 25px;
+    border-bottom: 4px solid #b22222;
 }
 
 header h1 {
-    font-size: 35px;
-    letter-spacing: 2px;
-    margin: 10px;
+    color: gold;
+    font-size: 36px;
+    letter-spacing: 3px;
 }
 
 /* Imagens */
 section img {
-    width: 80%;
+    width: 75%;
+    height: auto;
     display: block;
-    margin: 30px auto;
-    border-radius: 10px;
+    margin: 35px auto;
+    border-radius: 15px;
+    border: 3px solid #b22222;
 }
 
-/* Conteúdo */
+/* Área principal */
 .conteudo {
-    width: 80%;
+    width: 75%;
     margin: auto;
     padding: 20px;
 }
 
-/* Títulos */
-h2 {
-    color: #e63946;
-    font-size: 26px;
-    border-bottom: 2px solid darkred;
-    padding-bottom: 10px;
-    margin-top: 35px;
+/* Seções */
+.conteudo section {
+    background-color: #303030;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
 }
 
-/* Parágrafos */
+/* Títulos */
+h2 {
+    color: gold;
+    font-size: 27px;
+    border-left: 5px solid #b22222;
+    padding-left: 12px;
+}
+
+/* Textos */
 p {
     font-size: 17px;
-    line-height: 1.6;
+    line-height: 1.8;
     text-align: justify;
 }
 
-/* Informações */
+/* Destaques */
 strong {
-    color: #ff4d4d;
+    color: #ff5555;
 }
 
 /* Rodapé */
 footer {
-    background-color: darkred;
-    color: white;
+    background-color: #303030;
+    border-top: 4px solid #b22222;
     text-align: center;
-    padding: 15px;
+    padding: 20px;
     margin-top: 40px;
 }
 
 footer p {
     text-align: center;
+    color: gold;
     font-weight: bold;
 }
