@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111111;
+    color: white;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #8B0000;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.conteudo {
+    width: 85%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    color: #e63946;
+    border-bottom: 2px solid #8B0000;
+    padding-bottom: 8px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.imagem {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.imagem img {
+    width: 90%;
+    max-width: 850px;
+    border-radius: 10px;
+}
+
+.informacoes {
+    background-color: #222222;
+    border-left: 5px solid #8B0000;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+.informacoes p {
+    text-align: left;
+}
+
+/* Rodapé */
+footer {
+    background-color: #8B0000;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
